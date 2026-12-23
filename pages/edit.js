@@ -786,7 +786,7 @@ const Edit = () => {
               </div>
               <hr className="my-10"></hr>
               <div className="flex">
-                <label className="w-1/5 text-lg opacity-50">Frameworks</label>
+                <label className="w-1/5 text-lg opacity-50">Technical Tools</label>
                 <div className="w-4/5 ml-10 flex flex-col">
                   {data.resume.frameworks.map((framework, index) => (
                     <div key={index} className="flex">
@@ -844,7 +844,7 @@ const Edit = () => {
               </div>
               <hr className="my-10"></hr>
               <div className="flex">
-                <label className="w-1/5 text-lg opacity-50">Others</label>
+                <label className="w-1/5 text-lg opacity-50">Core Skills</label>
                 <div className="w-4/5 ml-10 flex flex-col">
                   {data.resume.others.map((other, index) => (
                     <div key={index} className="flex">

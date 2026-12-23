@@ -1,9 +1,8 @@
 {
     "name": "Stanley",
     "headerTaglineOne": "Hello 👋",
-    "headerTaglineTwo": "I'm Stanley - curious",
-    "headerTaglineThree": "marketer and devloper",
-    "headerTaglineFour": " based in Taichung, Taiwan.",
+    "headerTaglineTwo": "I'm Stanley - AI Operations & Data Specialist",
+    "headerTaglineThree": "based in Taichung, Taiwan.",
     "showCursor": true,
     "showBlog": false,
     "darkMode": true,
@@ -29,6 +28,7 @@
         {
             "id": "1",
             "title": "MovieBuff",
+            "date": "Jun 2024 – Nov 2024",
             "description": "Design and Develop a movie information website, implementing the knowledge of utilizing API, NextJS framework, and ChartJS package.",
             "imageSrc": "/images/MovieBuff.png",
             "url": "https://movie-git-features-stanely86s-projects.vercel.app",
@@ -38,6 +38,7 @@
         {
             "id": "2",
             "title": "Mrd.Cash",
+            "date": "Aug 2021 – Apr 2023",
             "description": "Developed and designed the latest version of the company's official website using Elementor on WordPress.",
             "imageSrc": "/images/Mrd.cash.png",
             "url": "https://mrd.cash/",
@@ -47,6 +48,7 @@
         {
             "id": "3",
             "title": "ASDVC Web Developer Internship Program",
+            "date": "Apr 2024 – Apr 2024",
             "description": "Executed UI expertise to design the websites via WIX to introduce the impactful conferences attended by ASDVC congresses.",
             "imageSrc": "/images/ASDVC.png",
             "url": "https://www.asdvc.org/copy-of-general-assembly-ssccc",
@@ -56,6 +58,7 @@
         {
             "id": "4",
             "title": "HTML/CSS/ JavaScript/ React Projects",
+            "date": "Dec 2023 – Dec 2024",
             "description": "Gathered all practice projects under various programming languages and documented my progress in learning web development.",
             "imageSrc": "/images/Projects.png",
             "url": "https://67085d73e749999dd3f9543d--ver1-to-do-list.netlify.app/",
@@ -65,6 +68,7 @@
         {
             "id": "5",
             "title": "Art Sphere",
+            "date": "Feb 2024 – Dec 2024",
             "description": "Develop diverse themed pages to enhance the website's internal linking structure, improving SEO performance and facilitating material downloads for users with WordPress.",
             "imageSrc": "/images/ArtSphere.png",
             "url": "https://artsphere.org/",
@@ -74,6 +78,7 @@
         {
             "id": "6",
             "title": "Zoo Task Manager",
+            "date": "Mar 2024 – Apr 2024",
             "description": "Designed an educational App, Zoo Task Manager with Figma, aiming to boost students' productivity by combining the idea of cultivating their own zoo and their study todo list.",
             "imageSrc": "/images/task.png",
             "url": "https://www.figma.com/design/tEJsbO9jEKAiRr5vTWv3EA/Zoo-Task-Manager?node-id=0-1&t=L0U7AB6aRR3uNIzx-1",
@@ -83,6 +88,7 @@
         {
             "id": "7",
             "title": "Instagram Engagement Analysis | Personal Project",
+            "date": "Jul 2025 – Jul 2025",
             "description": "• Extracted and cleaned social media data from Meta Business Suite • Transformed engagement metrics (likes, comments, reach) using Python (Pandas, NumPy) • Created an interactive visualization in Tableau to identify top-performing posts and audience trends",
             "imageSrc": "/images/IGPerformance.png",
             "url": "https://github.com/stanely86/Instagram-Performance-Analysis-Using-Python-Tableau",
@@ -110,6 +116,7 @@
         {
             "id": "10",
             "title": "Mrd.Cash | SEO",
+            "date": "Aug 2021 – Mar 2023",
             "description": "Formulated and implemented SEO strategies, resulting in a monthly increase of organic website traffic to 10,000 users. Estimated advertising performance at USD 4000 per month.",
             "imageSrc": "/images/Mrd.cash.png",
             "url": "https://mrd.cash/",
@@ -119,6 +126,7 @@
         {
             "id": "11",
             "title": "Handy AI software & Easy Ecommerce | Short-video",
+            "date": "Feb 2022 – Aug 2026",
             "description": "Creating, editing, and planning short videos regarding powerful AI software and the Microsoft Office tutorials. Produced 100+ videos, grown 120k Instagram followers, and reached 1M monthly impressions.",
             "imageSrc": "/images/gemini3d.png",
             "url": "https://www.instagram.com/reel/DL7GXT2hdK3/",
@@ -128,6 +136,7 @@
         {
             "id": "12",
             "title": "3 min mortgage tips | Video",
+            "date": "Aug 2021 – Mar 2023",
             "description": "Designed, created, and implemented content strategies for 60+ videos to increase organic viewers to 2,500/month for the YouTube channel.",
             "imageSrc": "/images/mortgage.png",
             "url": "https://www.youtube.com/channel/UCze8MDu2rCd-1QPsj5onk1g/",
@@ -137,6 +146,7 @@
         {
             "id": "13",
             "title": "Checker Technology | PPC & Video Advertising",
+            "date": "Dec 2021 – May 2022",
             "description": "Executed PPC & Video advertising campaign for 15 companies, including Wedding, Dentistry, Photography. Average CTR surpassed 4%.",
             "imageSrc": "/images/checker.webp",
             "url": "https://drive.google.com/drive/u/1/folders/1NXzCu8kjOl9dG6KJONKRw0kAAa5uTMJa",
@@ -146,6 +156,7 @@
         {
             "id": "14",
             "title": "Social Media Marketing | Sweetrans Translation",
+            "date": "May 2020 – Aug 2022",
             "description": "Optimized content strategy and visual design to increase engagement rate by 30% in a month on social media.",
             "imageSrc": "/images/SWEETTRANS.png",
             "url": "https://drive.google.com/drive/u/1/folders/1NXzCu8kjOl9dG6KJONKRw0kAAa5uTMJa",
@@ -155,10 +166,41 @@
         {
             "id": "15",
             "title": "Video Marketing | Gospel Tech INC.",
+            "date": "Nov 2020 – Jan 2021",
             "description": "Planned and executed online and offline marketing campaigns for various businesses",
             "imageSrc": "/images/Gospel.png",
             "url": "hhttps://youtu.be/LCUQYF5hqE8?si=knsNswO4P59BC85V",
             "tag": "Video Editing | Social Media Marketing | Content Creation",
+            "category": "marketing"
+        },
+        {
+            "id": "16",
+            "title": "Multi-Source ETL & LLM Rubric Evaluator (n8n)",
+            "date": "Dec 2026 – Present",
+            "description": "Engineered an automated multi-source ETL and LLM-assisted evaluation pipeline in self-hosted n8n to aggregate, normalize, and score ~200 unstructured listings per run against a structured competency rubric. Built parallel Apify ingestion branches, resilient batch looping with URL deduplication, Google Gemini API LLM-as-a-Judge scoring (strict JSON), and automated HTML briefs pushed to Google Docs (Drive v3 API) and Google Sheets.",
+            "imageSrc": "/images/n8nmultisourceetlllmevaluator.png",
+            "url": "https://github.com/stanely86/n8n-multi-source-etl-llm-evaluator",
+            "tag": "n8n | API | Google Gemini API | Apify | ETL | LLM Evaluation",
+            "category": "datascience"
+        },
+        {
+            "id": "17",
+            "title": "LLM Red Teaming & Safety Evaluation Dashboard",
+            "date": "Oct 2026 – Present",
+            "description": "Engineered an automated LLM red teaming pipeline using Promptfoo to expose safety vulnerabilities across Hallucination, COPPA, and Cybercrime vectors. Processed raw CSV evaluation data to build an interactive one-page Tableau dashboard that visualizes pass/fail/error rates and categorizes model blind spots into actionable AI safety insights.",
+            "imageSrc": "/images/LLM Red Teaming & Safety Evaluation Dashboard.jpeg",
+            "url": "https://github.com/stanely86/taiwan-llm-safety-benchmark",
+            "tag": "Red Teaming | RLHF | Promptfoo | Tableau | AI Safety | Data Visualization",
+            "category": "datascience"
+        },
+        {
+            "id": "18",
+            "title": "Product Thinking Cultivation Technique",
+            "date": "Apr 2025 – Jun 2025",
+            "description": "Completed Product Thinking Cultivation Technique led by Silicon Valley product manager Chloe Shih, focusing on user-centered development, holistic product strategy, and data-driven iteration.",
+            "imageSrc": "/images/Certificate of Product manager.png",
+            "url": "https://www.linkedin.com/in/stanely86/details/projects/edit/forms/1652881920/",
+            "tag": "Product Management | Product Marketing | Product Strategy",
             "category": "marketing"
         }
     ],
@@ -184,24 +226,33 @@
             "description": "We combine creative design and technical skills to build striking 3D visualisations that bring your project to life."
         }
     ],
-    "aboutpara": "I’m a digital marketer with 2+ years of experience in SEO, web analytics, PPC advertising, and content creation, now actively transitioning into the data analytics field. My background has equipped me with strong analytical thinking, data-driven decision making, and hands-on experience with tools like Google Analytics 4 (GA4), Google Search Console, and various advertising platforms.\n\n To deepen my data skills, I’ve completed certifications in Google Data Analytics, Python, SQL, and Tableau, and I’m currently building end-to-end data analysis projects using Python (Pandas, NumPy), SQL, and Tableau to strengthen my portfolio. My passion lies in using data to uncover insights, optimize business performance, and support strategic decisions.\n\n\n\n I’m excited to apply my combined marketing and analytical experience to solve real-world business problems, whether in marketing analytics, product analytics, or general data analysis roles.",
+    "aboutpara": "I’m a data-driven AI Operations & Trust & Safety specialist with a background in digital marketing, content operations, and analytics. Most recently, I worked in GenAI Trust & Safety at Accenture, where I focused on LLM red-teaming, adversarial testing, and human-in-the-loop (HITL) evaluation to align AI models with safety policies and cultural nuances across Mandarin and English markets.\n\nCombining my analytical foundation in Python (Pandas, NumPy), SQL, and Tableau with hands-on workflow automation (n8n, APIs, Promptfoo), I build scalable evaluation pipelines, automated ETL systems, and interactive dashboards that turn messy data into actionable insights.\n\nPreviously, I spent 3+ years in digital marketing and content production—growing organic traffic, managing PPC campaigns, and scaling short-form video channels to 1M+ monthly views. I’m passionate about bridging technical execution with real-world business impact across AI safety, data operations, and product analytics.",
     "resume": {
-        "tagline": "👋  I'm a software engineer, product designer.",
-        "description": "2+ years of experience in SEO, web analytics, PPC advertising, and content creation, now actively transitioning into the data analytics field. My background has equipped me with strong analytical thinking, data-driven decision making, and hands-on experience with tools like Google Analytics 4 (GA4), Google Search Console, and various advertising platforms. I’m excited to apply my combined marketing and analytical experience to solve real-world business problems, whether in marketing analytics, product analytics, or general data analysis roles.",
+        "fullName": "Stanley Chao",
+        "location": "Taichung City, Taiwan",
+        "tagline": "Data Analyst & AI Operations Specialist | LLM Evaluation, Content Moderation, Platform Responsibility | Bilingual (Mandarin/English)",
+        "description": "Data-driven professional with experience in content operations, analytics, and digital media, focused on AI safety, LLM evaluation, and platform responsibility. At Accenture, I conducted LLM red-teaming and human-in-the-loop evaluation, documented failure patterns with QA leads, and applied native Traditional Chinese expertise to identify culturally nuanced safety risks for Taiwan and Hong Kong markets. I bring skills in Python (Pandas, NumPy), SQL, Tableau, Promptfoo, and n8n, with experience in content moderation, policy enforcement, ETL, and workflow automation. Bilingual in Mandarin Chinese and English, I’m targeting Data Analyst and AI Operations roles in LLM evaluation, Trust & Safety, content moderation, and responsible AI deployment.",
         "experiences": [
             {
+                "id": "8",
+                "dates": "November 2025 - October 2026",
+                "type": "Full Time",
+                "position": "Trust & Safety - GenAI Prompt Associate at Accenture",
+                "bullets": "Designed adversarial prompts for LLM red-teaming and stress tests to identify vulnerabilities in safety filters.|Evaluated AI-generated responses against strict safety guidelines through human-in-the-loop review, validating quality and compliance.|Escalated edge cases and logic failures; collaborated with QA leads to document failure patterns and refine safety rubrics.|Applied native Traditional Chinese expertise to detect linguistic bias and hallucinations, supporting safe model behavior for Taiwan and Hong Kong markets.|Met throughput targets in prompt generation and vulnerability labeling while maintaining high-quality training data."
+            },
+            {
                 "id": "1",
-                "dates": "Jul 2024 - Present",
+                "dates": "July 2024 - June 2026",
                 "type": "Freelance",
                 "position": "Traditional Chinese AI Fact checker - at Outlier AI",
                 "bullets": "Provided high-quality Traditional Chinese translations for diverse projects, ensuring cultural and contextual accuracy.|Wrote engaging and coherent Traditional Chinese content, including short stories, marketing copy, and technical documentation.|Evaluated AI-generated Traditional Chinese text for factual accuracy, language fluency, and adherence to client requirements.|Ranked AI-generated responses based on their relevance, accuracy, and alignment with user intent.|Collaborated on improving AI models by providing detailed feedback and insights into Traditional Chinese linguistic nuances."
             },
             {
                 "id": "2",
-                "dates": "Jan 2020 - Present",
+                "dates": "January 2022 - August 2026",
                 "type": "Freelance",
                 "position": "Content Marketing Specialist (Short-Form) - at Digital Origin LLC",
-                "bullets": "Created short videos, grew Instagram followers by 100K, and achieved over 1M monthly views, as well as video content including AI tools introductions, MS Office tutorials, useful mobile apps, and entrepreneurial stories.|Managed media performances across TikTok, Instagram, Facebook, and YouTube, analyzing data to inform topic planning and revisions.|Monitored competitors' content strategies and results, proactively adapting video presentation formats to enhance engagement."
+                "bullets": "Created short videos, grew Instagram followers by 140K, and achieved over 1M monthly views, producing content about AI tools, MS Office tutorials, useful mobile apps, and entrepreneurial stories.|Managed performance across TikTok, Instagram, Facebook, and YouTube, analyzing data to inform topic planning and revisions.|Monitored competitors' content strategies and results, proactively adapting video formats to enhance engagement."
             },
             {
                 "id": "3",
@@ -226,14 +277,14 @@
             },
             {
                 "id": "6",
-                "dates": "Apr 2020 - Aug 2022",
+                "dates": "January 2020 - August 2022",
                 "type": "Part Time",
-                "position": "Social Media Intern - at Sweetrans Translation",
+                "position": "Social Media Intern / Social Media Marketing Intern - at Sweetrans Translation",
                 "bullets": "Planned weekly interactive posts and Performed copywriting and video and image production on social media and website.| Designed visuals on web website pages including banners and informative graphs using Adobe Photoshop or Canvas.| Modified website layout by revising HTML and CSS code through CMS.| Optimized content strategy and visual design to increase engagement rate by 30% in a month on social media."
             },
             {
                 "id": "7",
-                "dates": "Apr 2020 - Aug 2022",
+                "dates": "November 2020 - 2021",
                 "type": "Part Time",
                 "position": "Marketing Intern - at Gospel Tech INC",
                 "bullets": "Planned and executed online and offline marketing campaigns for various businesses|Designed social media posts, print posters, online platform banners, and websites for different merchants|Managed the company's YouTube channel, wrote video scripts for business collaborations, and handled production, post-production, and editing processes"
@@ -241,34 +292,44 @@
         ],
         "education": {
             "universityName1": "Diablo Valley College",
-            "universityDate1": "．2023-2024",
-            "universityPara1": "．Computer Science",
-            "universityName2": "National Kaohsiung University of Science and Technology",
-            "universityDate2": "．2016-2020",
-            "universityPara2": "．Intelligent Business"
+            "universityDate1": "August 2023 - December 2024",
+            "universityPara1": "Certificate, Computer Science",
+            "universityName2": "National Kaohsiung University of Applied Sciences",
+            "universityDate2": "September 2016 - June 2020",
+            "universityPara2": "Bachelor's degree, Management Information Systems, General",
+            "universityName3": "National Kaohsiung University of Science and Technology",
+            "universityDate3": "",
+            "universityPara3": "Business/Commerce, General"
         },
         "languages": [
-            "Javascript",
-            "HTML5",
-            "CSS",
-            "Python",
-            "SQL"
+            "Mandarin Chinese (Native)",
+            "English (Fluent)"
         ],
         "frameworks": [
-            "React",
-            "Typescript",
-            "NodeJs",
-            "NextJS"
+            "Python (Pandas, NumPy)",
+            "SQL",
+            "Tableau",
+            "n8n",
+            "Promptfoo"
         ],
         "others": [
-            "Figma",
-            "Tableau",
-            "WordPress",
-            "Google Analytics",
-            "SEO",
-            "Google Ads",
-            "Adobe Premiere",
-            "Adobe PhotoShop"
+            "LLM Evaluation",
+            "Prompt Engineering",
+            "Trust & Safety",
+            "Content Moderation",
+            "Policy Enforcement",
+            "ETL",
+            "Workflow Automation",
+            "Risk Assessment",
+            "Data Visualization",
+            "Cross-Functional Communication"
+        ],
+        "certifications": [
+            "CliftonStrengths 34 Results",
+            "Product Thinking Cultivation Technique | From Concept to Practice",
+            "Become a Junior Data Analyst | Python Programming",
+            "Google Data Analytics Specialization",
+            "Tableau 2022 A-Z: Hands-On Tableau Training for Data Science"
         ]
     }
 }

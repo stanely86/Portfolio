@@ -1,11 +1,11 @@
 import React from "react";
 import Image from 'next/image';
 
-const WorkCard = ({ img, name, description, tag, onClick }) => {
+const WorkCard = ({ img, name, date, description, tag, onClick }) => {
   // Split the tag string into an array of tags, trimming any extra whitespace
   const tags = tag ? tag.split('|').map(t => t.trim()) : [];
   const myLoader = ({ src }) => {
-    return `https://stanely86.github.io/Portfolio//${src}`;
+    return `https://stanely86.github.io/Portfolio/${src.replace(/^\/+/, "")}`;
   }; 
   return (
     <div
@@ -27,6 +27,7 @@ const WorkCard = ({ img, name, description, tag, onClick }) => {
       <h1 className="mt-5 text-3xl font-medium">
         {name ? name : "Project Name"}
       </h1>
+      {date && <p className="text-sm opacity-60">{date}</p>}
       <h2 className="text-xl opacity-50">
         {description ? description : "Description"}
       </h2>

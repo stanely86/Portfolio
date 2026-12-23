@@ -13,6 +13,13 @@ import Cursor from "../components/Cursor";
 // Local Data
 import data from "../data/portfolio.json";
 
+const getProjectTimestamp = (project) => {
+  if (!project.date) return 0;
+
+  const endDate = project.date.split(" – ").pop();
+  return endDate === "Present" ? Number.MAX_SAFE_INTEGER : Date.parse(`1 ${endDate}`);
+};
+
 export default function Home() {
   // Ref
   const workRef = useRef();
@@ -22,7 +29,15 @@ export default function Home() {
   const textThree = useRef();
   const textFour = useRef();
 
-  const [activeTab, setActiveTab] = useState("frontend");
+  const [activeTab, setActiveTab] = useState("all");
+  const sortedProjects = [...data.projects].sort(
+    (project, compareProject) =>
+      getProjectTimestamp(compareProject) - getProjectTimestamp(project)
+  );
+  const visibleProjects =
+    activeTab === "all"
+      ? sortedProjects
+      : sortedProjects.filter((project) => project.category === activeTab);
 
   // Handling Scroll
   const handleWorkScroll = () => {
@@ -99,6 +114,21 @@ export default function Home() {
           {/* Tabs UI */}
           <div style={{ display: "flex", gap: "1rem", margin: "1rem 0" }}>
             <button
+              onClick={() => setActiveTab("all")}
+              style={{
+                padding: "0.5rem 1rem",
+                borderTop: "none",
+                borderLeft: "none",
+                borderRight: "none",
+                borderBottom: activeTab === "all" ? "2px solid #0070f3" : "none",
+                background: "none",
+                cursor: "pointer",
+                fontWeight: activeTab === "all" ? "bold" : "normal",
+              }}
+            >
+              All
+            </button>
+            <button
               onClick={() => setActiveTab("frontend")}
               style={{
                 padding: "0.5rem 1rem",
@@ -146,16 +176,13 @@ export default function Home() {
           </div>
           {/* Tab Content */}
           <div className="mt-5 laptop:mt-10 grid grid-cols-1 tablet:grid-cols-2 gap-4">
-            {data.projects.filter(
-              (project) => project.category === activeTab
-            ).length > 0 ? (
-              data.projects
-                .filter((project) => project.category === activeTab)
-                .map((project) => (
+            {visibleProjects.length > 0 ? (
+              visibleProjects.map((project) => (
                   <WorkCard
                     key={project.id}
                     img={project.imageSrc}
                     name={project.title}
+                    date={project.date}
                     description={project.description}
                     tag={project.tag}
                     onClick={() => window.open(project.url)}
