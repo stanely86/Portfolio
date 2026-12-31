@@ -174,6 +174,16 @@
             "category": "marketing"
         },
         {
+            "id": "19",
+            "title": "Automated A/B Testing RFM & LTV Pipeline",
+            "date": "Dec 2026 – Present",
+            "description": "Engineered an end-to-end automated analytics and reporting pipeline using Docker, PostgreSQL, self-hosted n8n, JavaScript, Gemini 2.5 Flash, Slack, Google Docs/Sheets, and Looker Studio to streamline A/B experiment readouts, RFM customer segmentation, and 12-month LTV forecasting. Queried PostgreSQL (growth_db) to run a two-proportion Z-test with automated Slack anomaly alerts, built a JavaScript node to deduplicate 149 unique buyers and model 12-month LTV ($303.79 avg; 18.79% VIP share), integrated Gemini 2.5 Flash to generate 3-section executive reports appended cleanly to Google Docs, and synced scored buyer data to Google Sheets to power a live Looker Studio dashboard (2026-09 to 2026-12).",
+            "imageSrc": "https://raw.githubusercontent.com/stanely86/Automated-A-B-Testing-RFM-LTV-Pipeline/main/Dashboard%20Preview.png",
+            "url": "https://github.com/stanely86/Automated-A-B-Testing-RFM-LTV-Pipeline",
+            "tag": "n8n | PostgreSQL | Docker | JavaScript | Gemini 2.5 Flash | Looker Studio | A/B Testing | RFM Segmentation | LTV Forecasting | ETL",
+            "category": "datascience"
+        },
+        {
             "id": "16",
             "title": "Multi-Source ETL & LLM Rubric Evaluator (n8n)",
             "date": "Dec 2026 – Present",

@@ -5,6 +5,9 @@ const WorkCard = ({ img, name, date, description, tag, onClick }) => {
   // Split the tag string into an array of tags, trimming any extra whitespace
   const tags = tag ? tag.split('|').map(t => t.trim()) : [];
   const myLoader = ({ src }) => {
+    if (/^https?:\/\//.test(src)) {
+      return src;
+    }
     return `https://stanely86.github.io/Portfolio/${src.replace(/^\/+/, "")}`;
   }; 
   return (
