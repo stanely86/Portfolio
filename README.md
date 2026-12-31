@@ -1,79 +1,23 @@
-![thumbnail](https://user-images.githubusercontent.com/16558205/180779213-ea740975-3df1-460a-a964-0a623ee25872.png)
+# Stanley Chao — AI Operations & Data Portfolio
 
-### Live - https://react-portfolio-template.netlify.app/
+Personal portfolio website showcasing projects in **AI Operations, LLM Evaluation & Safety, Automated ETL Pipelines, and Data Analytics**.
 
-### Demo Video - https://www.youtube.com/watch?v=62_HLbx2zLQ&t=9s
+Built with **Next.js** and **TailwindCSS**, featuring a clean minimal layout, dark mode toggle, category filtering, and a GUI editor for managing projects.
 
-### Tutorials
+## Featured Projects
 
-Youtube - https://www.youtube.com/watch?v=8cmJ2kR4SpM
+- **Automated A/B Testing RFM & LTV Pipeline** — End-to-end analytics pipeline using Docker, PostgreSQL, self-hosted n8n, JavaScript, Gemini 3.5 Flash, Slack, Google Docs/Sheets, and Looker Studio.
+- **Multi-Source ETL & LLM Rubric Evaluator (n8n)** — Automated ingestion and LLM-as-a-Judge evaluation pipeline built with n8n, Apify, Google Gemini API, and Google Drive/Sheets APIs.
+- **LLM Red Teaming & Safety Evaluation Dashboard** — Automated Promptfoo red-teaming workflow and interactive Tableau dashboard analyzing Hallucination, COPPA, and Cybercrime vectors.
 
-Blog - https://blog.chetanverma.com/how-to-build-a-portfolio-website-using-nextjs-and-tailwindcss
+## Tech Stack
 
-### Features - 
+- **Framework:** Next.js, React
+- **Styling:** TailwindCSS
+- **Deployment:** Vercel
 
-- Modern Stack (Next.js + TailwindCSS)
-- Minimal Design
-- Easy To Browse
-- Easy To Customize your details With GUI
-- Blog Crud (Create, Read, Update, Delete blog with easy to use UI).
-- Dark Mode
+## Local Development
 
-
-### Sections
-
-- Header
-- Work
-- Services
-- About
-- Contact
-- Markdown Blog
-
-
-### How To Use
-
-- Clone this repo
-- run `yarn`
-- `yarn dev`
-
-
-### How To Deploy - 
-
-- There are many ways to Deploy this repo.
-- here we are gonna use netlify
-- Login into netlify with github
-- after login select the forked repo or the repo you want to deploy
-- after selecting netlify will automatially deploy your website.
-
-Quickes way to deploy this repo - 
-
-[![Deploy To Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/chetanverma16/react-portfolio-template)
-
-
-### How To Contribute - 
-
-I would be very happy to review your PRs and all the awesome things that you can improve on this portfolio.
-
-
-### Tech Stack Used - 
-- Next.js
-- TailwindCSS
-
-
-### Thanks
-
-If you liked this portfolio template, don't forget to give it a ⭐.
-
-## Awesome Contributors
-[@Aryan3212](https://github.com/Aryan3212) [@achu-krishna](https://github.com/achu-krishna)
-
-## Supporting
-Many hours of hard work have gone into this project. Your support will be very appreciated!
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/chetanverma)
-
-
-
-
-
-
+```bash
+yarn install
+yarn dev
